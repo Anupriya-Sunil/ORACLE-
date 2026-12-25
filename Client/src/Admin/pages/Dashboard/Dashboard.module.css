@@ -1,0 +1,108 @@
+
+/* Main */
+.main {
+    flex: 1;
+   
+    padding: 25px;
+   background-color: #005461;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subtitle {
+    color: #34d399;
+    margin: 8px 0 25px;
+}
+
+.downloadbtn {
+    background: #4f46e5;
+    color: #fff;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Stats */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.statcard {
+    background: #0C7779;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.statcard p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.statcard span {
+    color: #34d399;
+}
+
+.statcard strong {
+    float: right;
+    color: #22c55e;
+}
+
+/* Content */
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* Chart */
+.chart {
+    background: #0C7779;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.chart h2 {
+    color: #34d399;
+}
+
+
+
+/* Transactions */
+.transactions {
+    background: #0C7779;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #0C7779;
+}
+
+.transaction h4 {
+    color: #34d399;
+}
+
+.transaction p {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.transaction button {
+    background: #34d399;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: #000;
+}

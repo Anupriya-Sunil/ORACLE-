@@ -1,0 +1,120 @@
+/* Main Form Container */
+.Plcontainer {
+    width: 520px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e5e5e5;
+}
+
+/* Title */
+.PlTitle {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    letter-spacing: 0.5px;
+}
+
+/* Form Layout */
+.Plform {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Input Field */
+.Plinput {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid #ccd1d9;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.Plinput:focus {
+    outline: none;
+    border-color: #2980b9;
+    box-shadow: 0 0 0 2px rgba(41,128,185,0.15);
+}
+
+/* Save Button */
+.Plbtn {
+    padding: 12px 22px;
+    background: #001F3D;
+    border: none;
+    color: #ffffff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.Plbtn:hover {
+    background: #162e66;
+    transform: translateY(-1px);
+}
+
+/* Table Container */
+.tablecontainer {
+    margin-top: 20px;
+    padding: 22px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e5e5e5;
+}
+
+/* Table */
+.pltable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+/* Table Cells */
+.pltable th,
+.pltable td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Table Header */
+.pltable th {
+    background: #001F3D;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-size: 13px;
+}
+
+/* Table Rows */
+.pltable tbody tr {
+    transition: background 0.2s;
+}
+
+.pltable tbody tr:hover {
+    background: #f2f6fc;
+}
+
+/* Action Links */
+.btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+    margin: 0 3px;
+    background: #547792;
+    color: #ffffff;
+}
+.btn:hover {
+    background: #2c80b4;
+}

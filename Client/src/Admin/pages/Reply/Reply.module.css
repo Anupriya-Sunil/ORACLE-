@@ -1,0 +1,61 @@
+.Container {
+    width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.Title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #001F3D;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* Textarea / Input */
+.input {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+.input:focus {
+    border-color: #005ac7;
+    box-shadow: 0 0 5px rgba(0, 90, 199, 0.3);
+}
+
+/* Button */
+.btn {
+    padding: 12px;
+    background: #001F3D;
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Button hover */
+.btn:hover {
+    background: #005ac7;
+    transform: scale(1.02);
+}

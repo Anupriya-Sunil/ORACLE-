@@ -1,0 +1,120 @@
+:root {
+  /* ---------- Light Theme (Violet Elegance) ---------- */
+
+  /* Background & Surfaces */
+  --color-bg: #F7F5FB;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-sidebar: #FFFFFF;
+  --color-sidebar-hover: #F3F0FA;
+
+  /* Primary Colors (Rich Violet) */
+  --color-primary: #7C3AED;
+  --color-primary-hover: #6D28D9;
+  --color-primary-light: #EDE9FE;
+  --color-primary-dark: #5B21B6;
+
+  /* Secondary Colors (Soft Lilac/Purple) */
+  --color-secondary: #A855F7;
+  --color-secondary-hover: #9333EA;
+  --color-secondary-light: #F5F3FF;
+
+  /* Accent Colors (Rose Pink — complementary warm contrast) */
+  --color-accent: #EC4899;
+  --color-accent-light: #FCE7F3;
+
+  /* Text Colors */
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #B0B7C3;
+  --color-text-on-primary: #FFFFFF;
+  --color-text-sidebar: #1A1A2E;
+
+  /* Status Colors */
+  --color-success: #059669;
+  --color-success-light: #D1FAE5;
+  --color-warning: #D97706;
+  --color-warning-light: #FEF3C7;
+  --color-error: #DC2626;
+  --color-error-light: #FEE2E2;
+  --color-info: #7C3AED;
+  --color-info-light: #EDE9FE;
+
+  /* Borders & Dividers */
+  --color-border: #E4DCFB;
+  --color-divider: #EDE9FE;
+  --color-input-border: #C4B5FD;
+  --color-input-focus: #7C3AED;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(109, 40, 217, 0.05);
+  --shadow-sm: 0 2px 4px rgba(109, 40, 217, 0.08);
+  --shadow-md: 0 4px 12px rgba(109, 40, 217, 0.1);
+  --shadow-lg: 0 8px 24px rgba(109, 40, 217, 0.12);
+  --shadow-xl: 0 12px 40px rgba(109, 40, 217, 0.15);
+  --shadow-primary: 0 4px 16px rgba(124, 58, 237, 0.3);
+
+  /* Spacing & Sizing */
+  --border-radius-sm: 4px;
+  --border-radius: 8px;
+  --border-radius-lg: 12px;
+  --border-radius-xl: 16px;
+  --transition-speed: 0.2s;
+  --transition-easing: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---------- Dark Theme (Violet Night) ---------- */
+[data-theme="dark"] {
+  /* Background & Surfaces */
+  --color-bg: #0D0B14;
+  --color-surface: #16132A;
+  --color-surface-elevated: #1E1A35;
+  --color-sidebar: #16132A;
+  --color-sidebar-hover: #1E1A35;
+
+  /* Primary Colors */
+  --color-primary: #A78BFA;
+  --color-primary-hover: #C4B5FD;
+  --color-primary-light: #1E1A35;
+  --color-primary-dark: #7C3AED;
+
+  /* Secondary Colors */
+  --color-secondary: #C084FC;
+  --color-secondary-hover: #D8B4FE;
+  --color-secondary-light: #1C1630;
+
+  /* Accent Colors (Rose Pink — glows on dark) */
+  --color-accent: #F472B6;
+  --color-accent-light: #2D1A28;
+
+  /* Text Colors */
+  --color-text-primary: #EDE9FE;
+  --color-text-secondary: #9CA3AF;
+  --color-text-tertiary: #4B5563;
+  --color-text-on-primary: #0D0B14;
+  --color-text-sidebar: #C4B5FD;
+
+  /* Status Colors */
+  --color-success: #34D399;
+  --color-success-light: #0D2E24;
+  --color-warning: #FBBF24;
+  --color-warning-light: #27200E;
+  --color-error: #F87171;
+  --color-error-light: #2D1414;
+  --color-info: #A78BFA;
+  --color-info-light: #1E1A35;
+
+  /* Borders & Dividers */
+  --color-border: #2D2550;
+  --color-divider: #241F44;
+  --color-input-border: #3D3460;
+  --color-input-focus: #A78BFA;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.8);
+  --shadow-primary: 0 4px 16px rgba(167, 139, 250, 0.35);
+}

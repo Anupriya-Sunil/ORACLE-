@@ -1,0 +1,252 @@
+.page {
+  min-height: calc(100vh - 72px);
+  padding: 28px 22px;
+  background: var(--color-bg);
+}
+
+.card {
+  max-width: 1050px;
+  margin: 0 auto;
+  border-radius: 20px !important;
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-divider) !important;
+  box-shadow: var(--shadow-lg) !important;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  padding: 20px 22px;
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-light),
+    var(--color-accent-light)
+  );
+  border-bottom: 1px solid var(--color-divider);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem !important;
+  font-weight: 900 !important;
+  letter-spacing: 1.4px;
+  color: var(--color-primary-dark);
+  background: var(--color-surface);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--color-divider);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.title {
+  margin-top: 10px !important;
+  font-weight: 950 !important;
+  font-size: 1.6rem !important;
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-weight: 700 !important;
+  color: var(--color-text-secondary);
+  font-size: 0.92rem !important;
+  margin-top: 4px !important;
+}
+
+.typeChip {
+  font-weight: 900 !important;
+  border-radius: 12px !important;
+  background: var(--color-primary-light) !important;
+  border: 1px solid var(--color-primary) !important;
+  color: var(--color-primary-dark) !important;
+}
+
+/* BODY */
+.body {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 18px;
+}
+
+/* LEFT CARD */
+.previewBox {
+  border-radius: 18px;
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-divider);
+  box-shadow: var(--shadow-sm);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.previewIconRing {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  box-shadow: var(--shadow-primary);
+  display: grid;
+  place-items: center;
+}
+
+.previewIconInner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-divider);
+  display: grid;
+  place-items: center;
+}
+
+.previewIcon {
+  font-size: 56px !important;
+  color: var(--color-primary);
+}
+
+.previewTitle {
+  font-weight: 950 !important;
+  color: var(--color-text-primary);
+}
+
+.previewSub {
+  font-weight: 800 !important;
+  color: var(--color-text-secondary);
+}
+
+.previewMeta {
+  margin-top: 6px;
+}
+
+.previewPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--color-divider);
+  background: var(--color-bg);
+  font-weight: 900;
+}
+
+.pillIcon {
+  color: var(--color-primary);
+}
+
+/* RIGHT FORM */
+.details {
+  border-radius: 18px;
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-divider);
+  box-shadow: var(--shadow-sm);
+  padding: 18px;
+}
+
+.formGrid {
+  display: grid;
+  gap: 12px;
+}
+
+.fieldCard {
+  display: flex;
+  gap: 12px;
+  border-radius: 16px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-divider);
+  padding: 14px;
+}
+
+.iconWrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-on-primary);
+  flex-shrink: 0;
+  margin-top: 26px;
+}
+
+.fieldContent {
+  flex: 1;
+}
+
+.label {
+  font-size: 0.8rem !important;
+  font-weight: 900 !important;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px !important;
+}
+
+/* INPUT FIX */
+.input :global(.MuiInputBase-root) {
+  color: var(--color-text-primary) !important;
+}
+.input :global(.MuiOutlinedInput-root) {
+  border-radius: 14px !important;
+  background: var(--color-surface) !important;
+}
+.input :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 0 4px var(--color-primary-light) !important;
+}
+.inputIcon {
+  color: var(--color-primary);
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.primaryBtn {
+  border-radius: 14px !important;
+  font-weight: 900 !important;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)) !important;
+  color: var(--color-text-on-primary) !important;
+}
+
+.ghostBtn {
+  border-radius: 14px !important;
+  font-weight: 900 !important;
+  border: 1.5px solid var(--color-primary) !important;
+  color: var(--color-primary) !important;
+}
+
+.loading {
+  padding: 70px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.loadingText {
+  font-weight: 800 !important;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 900px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+}

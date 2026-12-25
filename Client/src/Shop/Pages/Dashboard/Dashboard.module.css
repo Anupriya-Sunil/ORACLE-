@@ -1,0 +1,120 @@
+.page {
+  min-height: calc(100vh - 72px);
+  padding: 28px 22px;
+  background: var(--color-bg);
+}
+
+.card {
+  max-width: 1150px;
+  margin: 0 auto;
+  border-radius: 24px !important;
+  overflow: hidden;
+  border: 1px solid var(--color-divider) !important;
+  background: var(--color-surface) !important;
+  box-shadow: var(--shadow-xl) !important;
+}
+
+/* Header */
+.header {
+  padding: 24px;
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-light),
+    var(--color-accent-light)
+  );
+  border-bottom: 1px solid var(--color-divider);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem !important;
+  font-weight: 950 !important;
+  letter-spacing: 1.4px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--color-divider);
+  background: var(--color-surface);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.title {
+  margin-top: 12px !important;
+  font-weight: 980 !important;
+  font-size: 1.9rem !important;
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  margin-top: 6px !important;
+  font-weight: 800 !important;
+  color: var(--color-text-secondary);
+}
+
+.typeChip {
+  font-weight: 950 !important;
+  border-radius: 14px !important;
+  background: var(--color-primary-light) !important;
+  border: 1px solid var(--color-primary) !important;
+  color: var(--color-primary-dark) !important;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  padding: 24px;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-divider);
+  box-shadow: var(--shadow-sm);
+  transition: 0.2s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.statLabel {
+  font-size: 0.9rem !important;
+  font-weight: 900 !important;
+  color: var(--color-text-secondary);
+}
+
+.statValue {
+  font-size: 1.4rem !important;
+  font-weight: 980 !important;
+  color: var(--color-text-primary);
+}
+
+/* Hero */
+.hero {
+  padding: 24px;
+}
+
+.heroImg {
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid var(--color-divider);
+  box-shadow: var(--shadow-md);
+}

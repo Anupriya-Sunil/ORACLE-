@@ -1,0 +1,9 @@
+.GuestMainContainer {
+    display: flex;
+}
+   
+.Container
+{
+    margin: 10px;
+    min-height: 500px;
+}
